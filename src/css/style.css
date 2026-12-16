@@ -461,10 +461,6 @@ p { max-width: 70ch; }
   padding: 6rem 0;
 }
 
-.featured-tips-grid,
-  .posts-grid {
-    grid-template-columns: 1fr;
-  }
 
 /* ============================================================
    HOME — CTA BAND
@@ -1095,10 +1091,6 @@ p { max-width: 70ch; }
   font-size: 0.95rem;
 }
 
-.instructors-table {
-  width: 100%;
-  /* ...your existing rules... */
-}
 
 .instructors-table th[data-sort] {
   cursor: pointer;
