@@ -102,15 +102,8 @@ p { max-width: 70ch; }
   display: block;
   margin-bottom: 0.75rem;
 }
-.page-hero .page-label {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--sa-signal);
-  display: block;
-  margin-bottom: 0.75rem;
-}
+
+
 }
 
 .text-dim   { color: var(--sa-chrome-dim); }
