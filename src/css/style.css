@@ -513,13 +513,13 @@ p { max-width: 70ch; }
 
   .post-card-image {
   display: block;
-  aspect-ratio: 16/9;
+  aspect-ratio: 3/2;
   overflow: hidden;
   background: var(--sa-panel);
 }
 
 .post-card-image--placeholder {
-  aspect-ratio: 16/9;
+  aspect-ratio: 3/2;
   background: var(--sa-panel);
   border-bottom: 2px solid var(--sa-signal);
   display: flex;
