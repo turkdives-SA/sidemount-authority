@@ -104,7 +104,6 @@ p { max-width: 70ch; }
 }
 
 
-}
 
 .text-dim   { color: var(--sa-chrome-dim); }
 .text-faint { color: var(--sa-chrome-faint); }
@@ -540,7 +539,6 @@ p { max-width: 70ch; }
   text-transform: uppercase;
   color: var(--sa-chrome-faint);
 }
-}
 
 .post-card-image img {
   width: 100%;
@@ -741,6 +739,9 @@ p { max-width: 70ch; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
 }
 
 .posts-grid.list-view {
