@@ -104,6 +104,26 @@ admin/config.yml, admin/index.html
 - Email notifications: Netlify > Project configuration > Notifications > add Email
   notification on Form submission event.
 
+## AXIS PRIMER SIGN-UP
+
+- Pages: /primer/ (form) and /primer/check-email/ (shown after sign-up). A band on Home and
+  Articles links to /primer/ (src/_includes/primer-band.njk).
+- **Off by default.** Settings are in src/_data/primer.json. While "enabled" is false, the live
+  site has no Primer pages or links. Pull request previews and `npm start` always show them.
+- Email service: Kit (kit.com). The form posts straight to Kit. Kit sends the confirmation
+  email and delivers the PDF. Never put the PDF in this repo: anyone could then download it
+  without signing up.
+- The postal address required in marketing emails is set in Kit, not on this site.
+
+To launch:
+1. In Kit, create a form with First name and Email. Under Settings > Confirmation Email, choose
+   Download and upload the approved Primer PDF. Leave auto-confirm unchecked.
+2. In the form's Settings > General, redirect to https://sidemountauthority.com/primer/check-email/
+3. Put the form's number in "kit_form_id" in primer.json, in a pull request. Keep "enabled" false.
+4. Sign up with your own email on that pull request's preview. Check that the confirmation email
+   and the PDF arrive. (The redirect goes to the live site, so that page shows a 404 until launch.)
+5. Set "enabled" to true and merge.
+
 ## WORKFLOW FOR EDITS
 
 Most edits are done in the GitHub web editor (pencil > edit > commit to main), which
