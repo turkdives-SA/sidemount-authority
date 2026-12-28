@@ -1,28 +1,28 @@
 ---
-title: "Deep Six Eddy Fins (Flippers): Eight Years Later, I'm Still Not Looking
+title: "Deep6 Eddy Fins (Flippers): Eight Years Later, I'm Still Not Looking
   at Anything Else"
-description: I reviewed the Deep Six Eddy fin eight years ago as a new diver
+description: I reviewed the Deep6 Eddy fin eight years ago as a new diver
   with 20 dives. Now, as a RAID Tech Trimix Sidemount Instructor, my verdict
   hasn't changed — it's only gotten stronger.
 date: 2026-06-29
 hero_image: /images/screenshot-2026-06-29-061016.png
-hero_image_alt: Deep Six Eddy fins on a reef. the best sidemount and technical
+hero_image_alt: Deep6 Eddy fins on a reef. the best sidemount and technical
   scuba diving fins for frog kick and back kick
 category: gear
 tags:
   - posts
 ---
-Eight years ago I shot a gear review of the Deep Six Eddy fins (Flippers) on my YouTube channel. I had 20 dives. I was diving out of the UAE, coming off an atomic aquatics split fin, and I was already convinced these were the best fins I'd ever put on my feet.
+Eight years ago I shot a gear review of the Deep6 Eddy fins (Flippers) on my YouTube channel. I had 20 dives. I was diving out of the UAE, coming off an atomic aquatics split fin, and I was already convinced these were the best fins I'd ever put on my feet.
 
 I wasn't wrong. I just didn't know yet how right I was.
 
-Today I'm a RAID Tech Trimix Sidemount Instructor. I've logged thousands of dives since that video — caves, wrecks, open water technical work, student evaluations, sidemount configurations with deco bottles — and the Deep Six Eddy is still on my feet. It is the only fin I will ever use again. That's not hyperbole. That's eight years of evidence.
+Today I'm a RAID Tech Trimix Sidemount Instructor. I've logged thousands of dives since that video — caves, wrecks, open water technical work, student evaluations, sidemount configurations with deco bottles — and the Deep6 Eddy is still on my feet. It is the only fin I will ever use again. That's not hyperbole. That's eight years of evidence.
 
 Here's the updated review.
 
 ## What I Said Then
 
-In the original video, I was a new diver trying to articulate why I'd moved away from split fins. The core observations were solid even if my experience was limited: the foot pocket fit like nothing else on the market, the frog kick was natural and powerful, the spring steel strap was included at a price point that made no sense for how good the product was, and Chris at Deep Six was genuinely engaged with helping me get the right fit remotely.
+In the original video, I was a new diver trying to articulate why I'd moved away from split fins. The core observations were solid even if my experience was limited: the foot pocket fit like nothing else on the market, the frog kick was natural and powerful, the spring steel strap was included at a price point that made no sense for how good the product was, and Chris at Deep6 was genuinely engaged with helping me get the right fit remotely.
 
 The minor complaints I had — needing to check the spring strap screws occasionally, the foot pocket draining slowly if you held the fin flat — are still technically true. They're also still irrelevant. I mentioned them to be fair. Eight years later I'd barely bother.
 
@@ -34,7 +34,7 @@ When I was doing that original review I was frog kicking recreational depths in 
 
 ### The Foot Pocket Is Still the Standard
 
-I've tried other fins over the years, not because I was unhappy, but because instructors get handed things to try and you stay curious. Every time, I came back to the same conclusion: nobody else has figured out the foot pocket the way Deep Six has. Most fins are designed around a generic mold. The Eddy is designed around an actual human foot, rounded where your foot is rounded, supportive where you need support. After a full day of diving, your feet aren't fighting the equipment. That matters more at depth, on longer dives, and when you're focused on your students rather than your fins.
+I've tried other fins over the years, not because I was unhappy, but because instructors get handed things to try and you stay curious. Every time, I came back to the same conclusion: nobody else has figured out the foot pocket the way Deep6 has. Most fins are designed around a generic mold. The Eddy is designed around an actual human foot, rounded where your foot is rounded, supportive where you need support. After a full day of diving, your feet aren't fighting the equipment. That matters more at depth, on longer dives, and when you're focused on your students rather than your fins.
 
 ### The Frog Kick Is Effortless
 
@@ -52,7 +52,7 @@ The original pair I reviewed eventually retired, not because they got worn out b
 
 When I reviewed these originally they were $110 a pair. Pricing shifts over time and they are now $229..95 from [Deep6](https://www.deep6gear.com/catalog/category/view/s/fins/id/9/) directly, but the value proposition has always been the same: you are getting a technically capable, instructor-grade fin at a price that should make the competition uncomfortable.
 
-I've seen divers spend more on fins that don't frog kick as well, don't fit as well, and don't hold up as well. The Deep Six Eddy has never once made me wish I'd spent more money.
+I've seen divers spend more on fins that don't frog kick as well, don't fit as well, and don't hold up as well. The Deep6 Eddy has never once made me wish I'd spent more money.
 
 ## Who These Fins Are For
 
@@ -66,7 +66,7 @@ The only diver these fins might not suit is someone doing extremely long surface
 
 Eight years ago I had 20 dives and a strong hunch. Now I have the dives to back it up, a few thousand in fact. 
 
-The Deep Six Eddy is the best fin I have ever used. It is the fin I teach in, the fin I cave dive in, the fin I recommend to every student or new instructor who asks me what to buy. I have no plans to change that.
+The Deep6 Eddy is the best fin I have ever used. It is the fin I teach in, the fin I cave dive in, the fin I recommend to every student or new instructor who asks me what to buy. I have no plans to change that.
 
 If you want to see where I started with these, the original video review is still up on [my YouTube channel](https://www.youtube.com/@SIDEMOUNT_AUTHORITY). It's a good time capsule; same fin, very different diver.
 
