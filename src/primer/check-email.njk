@@ -1,0 +1,19 @@
+---js
+{
+  layout: "base.njk",
+  title: "Check Your Email",
+  description: "Confirm your email address to get the AXIS Primer.",
+  noindex: true,
+  permalink: (data) => (data.primerMode === "off" ? false : "/primer/check-email/"),
+  eleventyExcludeFromCollections: true
+}
+---
+<header class="page-hero primer-check">
+  <div class="container">
+    <span class="eyebrow">One more step</span>
+    <h1>Check your email</h1>
+    <p>I've sent you a message with a button to confirm your address. Press it and you'll get the Primer.</p>
+    <p>Nothing after a few minutes? Look in your spam or promotions folder, or write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    <a href="/articles/" class="btn btn-ghost">Read the articles</a>
+  </div>
+</header>

@@ -1,0 +1,63 @@
+---
+layout: base.njk
+title: Privacy
+description: What Sidemount Authority collects when you use this website, why, who handles it and how to have it removed.
+permalink: /privacy/
+---
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Last updated December 28, 2026</span>
+    <h1>Privacy</h1>
+    <p>What this website collects, why, who handles it and how to have it removed.</p>
+  </div>
+</header>
+
+<section class="contact-section">
+  <div class="container">
+    <div class="post-content">
+
+      <h2>Who is responsible</h2>
+      <p>Sidemount Authority is run by Turk Vangel in the United States. For anything on this page, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+
+      <h2>What I collect and why</h2>
+
+      {% if primerMode != "off" %}
+      <h3>The AXIS Primer and my emails</h3>
+      <p>When you ask for the Primer, I collect your first name and email address. I use them to send you the Primer and emails about sidemount diving, the AXIS Method, and my training and books. The emails are sent through Kit, which also records when you signed up and may record whether you open an email or click a link in it.</p>
+      <p>I do this because you asked me to. You can change your mind at any time with the unsubscribe link in every email. I keep your details while you are subscribed. After you unsubscribe, your address stays on a do-not-email list unless you ask me to delete it.</p>
+      {% endif %}
+
+      <h3>The contact form</h3>
+      <p>I collect your name, email address, subject and message so I can answer you and arrange any training you ask about. Submissions are stored by Netlify, which hosts this website, and sent to my email. I keep them for as long as I need them to deal with your enquiry and any training that follows. Writing to me does not add you to an email list.</p>
+
+      <h3>Visitor statistics</h3>
+      <p>I use Google Analytics to see which pages people read. It uses cookies and similar technology to collect information such as the pages you visit, your approximate location, and your device and browser. Google keeps the detailed records for no more than 14 months. Google explains <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how it uses this information</a> and offers a <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">browser add-on that turns Analytics off</a>. You can also block or delete cookies in your browser.</p>
+
+      <h3>Running the website</h3>
+      <p>Your browser sends your IP address to the services that deliver these pages: Netlify for hosting and site login, and Google for fonts. Some articles include YouTube videos, and YouTube may set its own cookies.</p>
+
+      <h3>The instructor directory</h3>
+      <p>The <a href="/instructors/">instructor directory</a> shows names, locations and professional contact details. If you are listed and want your entry changed or removed, write to me.</p>
+
+      <h2>My legal reasons</h2>
+      <p>If you are in the UK or the European Economic Area, the law asks me to name my reason for using your information.{% if primerMode != "off" %} For the Primer and my emails, it is your consent.{% endif %} For contact messages, the directory, and running and improving the website, it is my legitimate interest in answering people, pointing divers to good instructors and keeping the site useful.</p>
+
+      <h2>Who else handles it</h2>
+      <p>I do not sell your information. These companies handle it so the website and emails can work:</p>
+      <ul>
+        {% if primerMode != "off" %}<li><a href="https://kit.com/privacy" target="_blank" rel="noopener">Kit</a>, for the email list</li>{% endif %}
+        <li><a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">Netlify</a>, for hosting and the contact form</li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, for Analytics, fonts and YouTube</li>
+      </ul>
+      <p>They may process it in the United States and other countries. My <a href="https://shop.sidemountauthority.com">shop</a> is run on Fourthwall, which has its own privacy policy.</p>
+
+      <h2>Your choices</h2>
+      <p><strong>You can object to how I use your information, and you can tell me to stop sending you email, at any time.</strong></p>
+      <p>You can also ask for a copy of what I hold about you, or ask me to correct it, delete it, limit how I use it or send it to you in a form you can take elsewhere. Write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. If you are in the UK or the European Economic Area and you are unhappy with my answer, you can complain to your data protection authority.</p>
+
+      <h2>Changes</h2>
+      <p>If this page changes, I will update the date at the top.</p>
+
+    </div>
+  </div>
+</section>

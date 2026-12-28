@@ -1604,3 +1604,48 @@ p { max-width: 70ch; }
    .merch-plug a {
      color: var(--sa-signal);
    }
+
+/* ============================================================
+   AXIS PRIMER SIGN-UP
+   ============================================================ */
+.primer-band {
+  background: var(--sa-void-soft);
+  border-bottom: none;
+}
+
+.primer-band p { text-wrap: balance; }
+
+.primer-grid h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.primer-copy p,
+.primer-copy ul {
+  color: var(--sa-chrome-dim);
+  margin-bottom: 1.25rem;
+}
+
+.primer-copy ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.primer-copy li { margin-bottom: 0.5rem; }
+
+.primer-grid .form-group label { color: var(--sa-chrome-dim); }
+
+.primer-consent {
+  color: var(--sa-chrome-dim);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.primer-grid .btn { justify-content: center; }
+
+.primer-grid .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primer-check p { margin-bottom: 1.25rem; }

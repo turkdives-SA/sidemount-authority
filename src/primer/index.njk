@@ -1,0 +1,56 @@
+---js
+{
+  layout: "base.njk",
+  title: "The AXIS Primer",
+  description: "A free introduction to the AXIS Method for certified sidemount divers and instructors. Four domains, five principles, two worked diagnoses and a dive review worksheet.",
+  permalink: (data) => (data.primerMode === "off" ? false : "/primer/"),
+  eleventyExcludeFromCollections: true
+}
+---
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Free download</span>
+    <h1>The AXIS Primer</h1>
+    <p>A systems approach to sidemount diving performance, for divers whose progress has stalled and instructors who want a clearer way to explain what they see.</p>
+  </div>
+</header>
+
+<section class="contact-section" aria-labelledby="primer-form-heading">
+  <div class="container">
+    <div class="contact-grid primer-grid">
+
+      <div class="primer-copy">
+        <h2>Stop correcting the same thing on every dive</h2>
+        <p>Many sidemount divers can hold a good position for a photograph and still finish dives tired, busy and slightly surprised by their own depth. More dives do not always fix it, because repeating a dive also repeats whatever was causing the trouble.</p>
+        <p>The Primer gives you a way to trace what you see back to what might be producing it. Inside:</p>
+        <ul>
+          <li>The four AXIS domains: Alignment, Execution, Integration and Stability</li>
+          <li>Five working principles, and where each one stops</li>
+          <li>Two worked diagnoses, step by step</li>
+          <li>A dive review worksheet to use with your instructor</li>
+        </ul>
+        <p>The equipment detail is for aluminum cylinders, using the 11.1 liter aluminum 80 as the example. It does not replace training.</p>
+      </div>
+
+      <div class="contact-info-card">
+        <h2 id="primer-form-heading">Get the Primer by email</h2>
+        <form class="contact-form"{% if primer.kit_form_id %} action="https://app.kit.com/forms/{{ primer.kit_form_id }}/subscriptions"{% endif %} method="POST">
+          <div class="form-group">
+            <label for="first-name">First name</label>
+            <input type="text" id="first-name" name="fields[first_name]" required autocomplete="given-name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email_address" required autocomplete="email" aria-describedby="primer-consent" />
+          </div>
+          <p class="primer-consent" id="primer-consent">You'll get the Primer, plus emails from me about sidemount diving, the AXIS Method, and my training and books. Unsubscribe any time with the link in every email. See my <a href="/privacy/">privacy page</a>.</p>
+          <button type="submit" class="btn btn-signal"{% if not primer.kit_form_id %} disabled{% endif %}>Send me the Primer</button>
+          {% if not primer.kit_form_id %}
+          <p class="primer-consent"><strong>Preview only.</strong> The form is not connected to an email service yet.</p>
+          {% endif %}
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>

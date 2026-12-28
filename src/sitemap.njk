@@ -34,6 +34,18 @@ eleventyExcludeFromCollections: true
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>{{ site.url }}/privacy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  {% if primerMode == "live" %}
+  <url>
+    <loc>{{ site.url }}/primer/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  {% endif %}
   {% for post in collections.posts %}
   <url>
     <loc>{{ site.url }}{{ post.url }}</loc>
