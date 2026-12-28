@@ -1649,3 +1649,71 @@ p { max-width: 70ch; }
 }
 
 .primer-check p { margin-bottom: 1.25rem; }
+
+/* ============================================================
+   COOKIE CONSENT
+   ============================================================ */
+.consent-banner {
+  position: fixed;
+  inset: auto 1rem 1rem;
+  z-index: 200;
+  max-width: 860px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--sa-panel);
+  border: 1px solid var(--sa-steel-light);
+  border-top: 2px solid var(--sa-signal);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.consent-banner[hidden] { display: none; }
+
+.consent-text { flex: 1; }
+
+.consent-banner h2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+}
+
+.consent-banner p {
+  color: var(--sa-chrome-dim);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.consent-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.consent-actions .btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.cookie-settings {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sa-chrome-faint);
+  transition: color var(--transition);
+}
+
+.cookie-settings:hover { color: var(--sa-chrome); }
+
+@media (max-width: 640px) {
+  .consent-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
