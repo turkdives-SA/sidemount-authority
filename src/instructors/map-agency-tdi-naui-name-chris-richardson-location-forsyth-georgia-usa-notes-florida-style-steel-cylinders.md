@@ -5,5 +5,5 @@ email: Chris@deep6gear.com
 agency: TDI,NAUI
 notes: |-
   Florida style (steel cylinders)
-  Founder-Deep 6 Expedition Gear
+  Founder-Deep6 Expedition Gear
 ---
