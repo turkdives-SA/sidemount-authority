@@ -115,6 +115,9 @@ admin/config.yml, admin/index.html
   without signing up.
 - The postal address required in marketing emails is set in Kit, not on this site.
 
+- /privacy/ is live whether or not the sign-up is on. Its Primer and Kit parts appear only when the
+  sign-up does. Update the page when the site starts using a new service.
+
 To launch:
 1. In Kit, create a form with First name and Email. Under Settings > Confirmation Email, choose
    Download and upload the approved Primer PDF. Leave auto-confirm unchecked.
