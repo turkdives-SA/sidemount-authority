@@ -41,7 +41,8 @@ not remember previous chats — this file is the memory.
 
 ## SEO / ANALYTICS
 
-- **Google Analytics 4 Measurement ID:** G-ESYE8E56BS (gtag snippet in base.njk before </head>)
+- **Google Analytics 4 Measurement ID:** G-ESYE8E56BS (loaded by src/js/consent.js, only after
+  a visitor accepts the cookie banner in src/_includes/consent-banner.njk)
 - **Google Search Console:** verified via TXT record; sitemap.xml submitted.
 - **Structured data:** JSON-LD (Organization, WebSite, Person) in base.njk before </head>.
 - Meta descriptions are keyword-rich on every page.
