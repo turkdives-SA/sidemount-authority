@@ -50,7 +50,7 @@ The original pair I reviewed eventually retired, not because they got worn out b
 
 ## The Price Point Is Still Absurd in the Best Way
 
-When I reviewed these originally they were $110 a pair. Pricing shifts over time and they are now $229..95 from [Deep6](https://www.deep6gear.com/catalog/category/view/s/fins/id/9/) directly, but the value proposition has always been the same: you are getting a technically capable, instructor-grade fin at a price that should make the competition uncomfortable.
+When I reviewed these originally they were $110 a pair. Pricing shifts over time and they are now $229.95 from [Deep6](https://www.deep6gear.com/catalog/category/view/s/fins/id/9/) directly, but the value proposition has always been the same: you are getting a technically capable, instructor-grade fin at a price that should make the competition uncomfortable.
 
 I've seen divers spend more on fins that don't frog kick as well, don't fit as well, and don't hold up as well. The Deep6 Eddy has never once made me wish I'd spent more money.
 
